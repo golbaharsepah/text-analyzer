@@ -24,7 +24,7 @@ def count_characters(text):
 
 def count_sentences(text):
     """Estimate sentence count using terminal punctuation."""
-    return len(re.findall(r"[.!?]+(?=\\s|$)", text.strip()))
+    return len(re.findall(r"[.!?]+(?=\s|$)", text.strip()))
 
 
 def most_frequent_words(text, limit=5):
